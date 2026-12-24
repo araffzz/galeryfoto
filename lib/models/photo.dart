@@ -2,8 +2,8 @@ class Photo {
   final int id;
   final String title;
   final String? description;
-  final String imageUrl;  // untuk tampil
-  final String imagePath; // untuk hapus
+  final String imageUrl;
+  final String imagePath;
   final DateTime createdAt;
 
   Photo({
@@ -24,5 +24,14 @@ class Photo {
       imagePath: map['image_path'] as String,
       createdAt: DateTime.parse(map['created_at'] as String),
     );
+  }
+
+  Map<String, dynamic> toMap() {
+    return {
+      'title': title,
+      'description': description,
+      'image_url': imageUrl,
+      'image_path': imagePath,
+    };
   }
 }
