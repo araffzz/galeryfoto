@@ -193,11 +193,3 @@ class _HomePageState extends State<HomePage> {
     );
   }
 }
-```[cite: 71, 72, 73, 74]
-
----
-
-### Langkah 3: Latihan Merge Conflict — Langkah K1 (Di Branch Kamu)
-Buka `lib/app_info.dart`, ubah baris `appTitle` menjadi nama panggilanmu (berbeda dari nama panggilan A dan C), lalu *commit* dan *push*:
-```dart
-const String appTitle = 'Galeri Foto – Faza Adima';
