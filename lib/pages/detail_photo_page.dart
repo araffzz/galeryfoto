@@ -37,6 +37,12 @@ class DetailPhotoPage extends StatelessWidget {
             child: Image.network(
               photo.imageUrl,
               fit: BoxFit.cover,
+              loadingBuilder: (context, child, progress) => progress == null
+                  ? child
+                  : const SizedBox(
+                height: 200,
+                child: Center(child: CircularProgressIndicator()),
+              ),
               errorBuilder: (context, error, stackTrace) => const SizedBox(
                 height: 200,
                 child: Icon(Icons.broken_image, size: 48),
